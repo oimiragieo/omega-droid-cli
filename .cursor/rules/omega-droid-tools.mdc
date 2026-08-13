@@ -1,0 +1,9 @@
+```bash
+node .claude/skills/omega-droid-cli/scripts/ask-droid.mjs "PROMPT" [--model MODEL] [-r EFFORT] [--auto low|medium|high] [--json] [--use-spec] [--skip-permissions-unsafe] [--timeout-ms N]
+```
+
+- `--json` → `droid exec -o json`
+- `--auto medium` = safe agentic (slash `/sandbox`); not yolo
+- `--skip-permissions-unsafe` cannot combine with `--auto`
+- Models: `droid exec --help` Available Models
+- Auth: `FACTORY_API_KEY` or login; WSL prefers Windows bridge / API key

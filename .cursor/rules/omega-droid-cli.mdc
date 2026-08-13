@@ -1,0 +1,6 @@
+```bash
+node .claude/skills/omega-droid-cli/scripts/ask-droid.mjs "PROMPT" [--model MODEL] [-r EFFORT] [--auto low|medium|high] [--json] [--use-spec] [--skip-permissions-unsafe] [--timeout-ms N]
+```
+
+When the user asks to run Droid headless / ask droid / brainstorm with droid, use this command.
+Default is read-only (no `--auto`). Use `--auto medium` for safe agentic work.
